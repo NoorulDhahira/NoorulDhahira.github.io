@@ -66,3 +66,4 @@ footer { padding: 40px 24px 60px; color: var(--muted); }
   .hero, .card { grid-template-columns: 1fr; }
   .mono { max-width: 300px; }
 }
+.hero .top-links { margin: 10px 0 0; font-size: 0.95rem; line-height: 1.7; }

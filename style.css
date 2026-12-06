@@ -74,3 +74,4 @@ footer { padding: 40px 24px 60px; color: var(--muted); }
 }
 
 .hero .top-links { margin: 10px 0 0; font-size: 0.95rem; line-height: 1.7; }
+.btn { margin-bottom: 10px; }

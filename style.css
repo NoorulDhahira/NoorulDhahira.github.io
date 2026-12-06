@@ -1,3 +1,4 @@
+/* Colors live in variables so light and dark mode are easy to switch */
 :root {
   --bg: #eef1f6;
   --card: #ffffff;
@@ -29,6 +30,7 @@ a { color: var(--accent); }
 h1, h2, h3 { margin: 0; line-height: 1.15; }
 .wrap { max-width: 1000px; margin: 0 auto; padding: 0 24px; }
 
+/* Navigation */
 nav { display: flex; gap: 18px; justify-content: flex-end; align-items: center; padding: 20px 0; flex-wrap: wrap; }
 nav a { color: var(--muted); text-decoration: none; }
 nav a:hover { color: var(--text); }
@@ -37,6 +39,7 @@ nav button {
   border-radius: 999px; padding: 6px 14px; cursor: pointer; font-size: 0.9rem;
 }
 
+/* Hero */
 .hero { display: grid; grid-template-columns: 1.2fr 1fr; gap: 40px; align-items: center; padding: 30px 0 80px; }
 .hero h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); }
 .hero p { color: var(--muted); max-width: 32em; margin: 18px 0 26px; }
@@ -46,6 +49,7 @@ nav button {
 .mono { background: var(--card); border: 1px solid var(--line); border-radius: 24px; padding: 12px; aspect-ratio: 1; }
 .mono canvas { width: 100%; height: 100%; display: block; }
 
+/* Sections and cards */
 section { padding: 60px 0; border-top: 1px solid var(--line); }
 section h2 { font-size: 2rem; margin-bottom: 28px; }
 .card {
@@ -57,13 +61,16 @@ section h2 { font-size: 2rem; margin-bottom: 28px; }
 .small { color: var(--muted); font-size: 0.9rem; }
 .narrow { max-width: 38em; }
 
+/* Skills */
 .skills { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; padding: 0; margin: 0; }
 .skills li { background: var(--tint); padding: 6px 16px; border-radius: 999px; }
 
 footer { padding: 40px 24px 60px; color: var(--muted); }
 
+/* Phones */
 @media (max-width: 760px) {
   .hero, .card { grid-template-columns: 1fr; }
   .mono { max-width: 300px; }
 }
+
 .hero .top-links { margin: 10px 0 0; font-size: 0.95rem; line-height: 1.7; }

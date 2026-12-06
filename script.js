@@ -1,26 +1,27 @@
-// 1. Your initials
+// ---------- 1. Your initials (change these two letters) ----------
 const INITIALS = "ND";
 
-// 2. Dark / light mode button
+// ---------- 2. Dark / light mode toggle ----------
 const themeBtn = document.getElementById("theme-btn");
 themeBtn.addEventListener("click", function () {
   document.body.classList.toggle("dark");
   const isDark = document.body.classList.contains("dark");
   themeBtn.textContent = isDark ? "Light mode" : "Dark mode";
-  drawMonogram();
+  drawMonogram(); // redraw so the dots pick up the new colors
 });
 
-// 3. Current year in the footer
+// ---------- 3. Current year in the footer ----------
 document.getElementById("year").textContent = new Date().getFullYear();
 
-// 4. Dot monogram (replaces a photo)
+// ---------- 4. Dot monogram (replaces a photo) ----------
 const canvas = document.getElementById("mono");
 const ctx = canvas.getContext("2d");
-const GRID = 24;
-const SIZE = canvas.width;
+const GRID = 24;                       // 24 x 24 dots
+const SIZE = canvas.width;             // canvas is 400 x 400
 const STEP = SIZE / GRID;
-let letterDots = [];
+let letterDots = [];                   // true where a dot is part of a letter
 
+// Draw the initials on a hidden canvas, then check which dots land on a letter
 function findLetterDots() {
   const hidden = document.createElement("canvas");
   hidden.width = GRID;
